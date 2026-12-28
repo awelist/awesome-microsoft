@@ -1,41 +1,78 @@
-doc "Awesome Name" {
+doc "Awesome Microsoft" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of high-quality resources, tools, products, APIs, and communities related to Microsoft technologies and services.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Microsoft Docs](https://learn.microsoft.com/) — Official documentation for all Microsoft products.
+    | - [Microsoft Developer](https://developer.microsoft.com/) — Developer resources, tools, and events.
+    | - [Microsoft Learn](https://learn.microsoft.com/en-us/training/) — Free learning paths and modules.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Microsoft Platforms" {
+    | - [Windows](https://www.microsoft.com/en-us/windows) — Official Windows platform.
+    | - [Microsoft Edge](https://www.microsoft.com/en-us/edge) — Chromium-based browser by Microsoft.
+    | - [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365) — Productivity apps like Word, Excel, Outlook, Teams.
+    | - [Xbox](https://www.xbox.com/) — Gaming and entertainment platform.
+  }
+
+  section "Developer Tools" {
+    | - [Visual Studio](https://visualstudio.microsoft.com/) — IDE for building apps for Windows, Android, iOS, and the web.
+    | - [Visual Studio Code](https://code.visualstudio.com/) — Lightweight and powerful code editor.
+    | - [PowerShell](https://github.com/PowerShell/PowerShell) — Task automation and configuration management framework.
+    | - [TypeScript](https://www.typescriptlang.org/) — Strongly typed JavaScript from Microsoft.
+    | - [F#](https://fsharp.org/) — Functional-first programming language.
+  }
+
+  section "Cloud & AI" {
+    | - [Azure](https://azure.microsoft.com/) — Microsoft’s cloud computing platform and services.
+    | - [Azure Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services/) — AI services and APIs.
+    | - [Azure DevOps](https://azure.microsoft.com/en-us/services/devops/) — Developer services for CI/CD pipelines.
+    | - [Microsoft Graph](https://developer.microsoft.com/en-us/graph) — Unified API to access Microsoft 365 services.
+  }
+
+  section "Productivity" {
+    | - [OneDrive](https://onedrive.live.com/) — Cloud storage from Microsoft.
+    | - [Outlook](https://outlook.live.com/) — Email and calendar service.
+    | - [Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) — Communication and collaboration platform.
+    | - [Power BI](https://powerbi.microsoft.com/) — Business analytics service.
+  }
+
+  section "Learning & Certifications" {
+    | - [Microsoft Learn Certifications](https://learn.microsoft.com/en-us/certifications/) — Official certifications and learning paths.
+    | - [Microsoft Virtual Training Days](https://www.microsoft.com/en-us/trainingdays) — Free online events and training.
+    | - [Pluralsight Microsoft Courses](https://www.pluralsight.com/partners/microsoft) — Microsoft-curated learning paths on Pluralsight.
+  }
+
+  section "Communities & Forums" {
+    | - [Microsoft Tech Community](https://techcommunity.microsoft.com/) — Community forums and discussions.
+    | - [Stack Overflow Microsoft Tag](https://stackoverflow.com/questions/tagged/microsoft) — Developer Q&A tagged with Microsoft.
+    | - [r/Microsoft](https://www.reddit.com/r/Microsoft/) — Reddit community for Microsoft topics.
+  }
+
+  section "Open Source Projects" {
+    | - [dotnet](https://github.com/dotnet) — Official .NET repositories.
+    | - [vscode](https://github.com/microsoft/vscode) — Visual Studio Code source code.
+    | - [TypeScript](https://github.com/microsoft/TypeScript) — Official TypeScript compiler and language.
+    | - [Terminal](https://github.com/microsoft/terminal) — The new Windows Terminal.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)**
+    | - **[Awesome Cloud Native](https://github.com/brandonhimpfen/awesome-cloud-native)**
+    | - **[Awesome Azure](https://github.com/brandonhimpfen/awesome-azure)**
+    | - **[Awesome Visual Studio Code](https://github.com/brandonhimpfen/awesome-vscode)**
   }
 
   section "Contribute" {
@@ -45,17 +82,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
